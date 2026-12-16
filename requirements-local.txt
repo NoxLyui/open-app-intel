@@ -1,0 +1,4 @@
+-r requirements.txt
+duckdb==1.5.6
+mcp>=1.13,<2
+pytest>=8

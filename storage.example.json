@@ -1,0 +1,6 @@
+{
+  "countries": ["tw", "us", "jp"],
+  "watch": ["com.openai.chatgpt", "com.instagram.android", "com.spotify.music", "com.whatsapp", "com.google.android.youtube"],
+  "archive": null,
+  "hot_days": 90
+}

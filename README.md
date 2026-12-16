@@ -1,3 +1,5 @@
+> **[本地采集、历史归档与 Codex MCP 使用说明](docs/local-intel.md)**
+
 <div align="center">
 
 <img src="assets/mascot.png" width="130" alt="The AppScope periscope, scanning a wall of app icons">

@@ -37,3 +37,12 @@ logs/
 
 # remembered federation contributor name (local only)
 .contributor
+
+# Local App Intel
+/storage.json
+/data/*
+!/data/anchors.example.json
+!/data/DATASET_CARD.md
+*.parquet
+*.db-wal
+*.db-shm
